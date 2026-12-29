@@ -3,8 +3,10 @@
 **A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing**
 
 <p align="center">
+  <a href="https://doi.org/10.1016/j.actaastro.2026.09.004"><b>Journal Paper</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://arxiv.org/abs/2604.14399"><img src="static/icon/arxiv.svg" alt="arXiv" width="16" height="16"></a>
-  &nbsp;<a href="https://arxiv.org/abs/2604.14399"><b>Paper</b></a>
+  &nbsp;<a href="https://arxiv.org/abs/2604.14399"><b>Preprint</b></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://wuaodi.github.io/SpaceMind/"><img src="static/icon/project.svg" alt="Webpage" width="16" height="16"></a>
   &nbsp;<a href="https://wuaodi.github.io/SpaceMind/"><b>Webpage</b></a>
@@ -160,17 +162,17 @@ The conference version of this work has been accepted at the **IAA Conference on
 
 If you find this project useful, please consider citing:
 
-Journal preprint: [arXiv:2604.14399](https://arxiv.org/abs/2604.14399)
+Journal paper: [Acta Astronautica 250, 416–431 (2027)](https://doi.org/10.1016/j.actaastro.2026.09.004). Preprint: [arXiv:2604.14399](https://arxiv.org/abs/2604.14399).
 
 ```bibtex
-@article{wu2026spacemind,
-  title={SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing},
+@article{wu2027spacemind,
+  title={SpaceMind: A modular and self-evolving embodied vision-language agent framework for autonomous on-orbit servicing},
   author={Wu, Aodi and Han, Haodong and Luo, Xubo and Wang, Ruisuo and He, Shan and Wan, Xue},
   journal={Acta Astronautica},
-  year={2026},
-  note={Under review},
-  eprint={2604.14399},
-  archivePrefix={arXiv}
+  year={2027},
+  volume={250},
+  pages={416--431},
+  doi={10.1016/j.actaastro.2026.09.004}
 }
 ```
 

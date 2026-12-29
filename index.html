@@ -2,7 +2,7 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <meta name="description" content="SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing">
+  <meta name="description" content="SpaceMind: A modular and self-evolving embodied vision-language agent framework for autonomous on-orbit servicing">
   <meta name="keywords" content="SpaceMind, on-orbit servicing, vision-language model, embodied agent, modular architecture, self-evolution">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpaceMind | Embodied VLM Agent for On-orbit Servicing</title>
@@ -17,7 +17,7 @@
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
-    "headline": "SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing",
+    "headline": "SpaceMind: A modular and self-evolving embodied vision-language agent framework for autonomous on-orbit servicing",
     "author": [
       {"@type": "Person", "name": "Aodi Wu", "url": "https://github.com/wuaodi"},
       {"@type": "Person", "name": "Haodong Han"},
@@ -26,7 +26,8 @@
       {"@type": "Person", "name": "Shan He"},
       {"@type": "Person", "name": "Xue Wan", "url": "https://people.ucas.edu.cn/~wanxue"}
     ],
-    "datePublished": "2026",
+    "datePublished": "2027-01",
+    "sameAs": "https://doi.org/10.1016/j.actaastro.2026.09.004",
     "image": "static/images/teaser.png",
     "keywords": ["on-orbit servicing", "vision-language model", "embodied agent", "modular architecture", "self-evolution"],
     "isAccessibleForFree": true,
@@ -133,7 +134,7 @@
   <div class="hero-body">
     <div class="container has-text-centered">
       <h1 class="title publication-title">
-        SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing
+        SpaceMind: A modular and self-evolving embodied vision-language agent framework for autonomous on-orbit servicing
       </h1>
 
       <div class="publication-authors">
@@ -151,9 +152,13 @@
       </div>
 
       <div class="publication-links" style="margin-top: 1rem;">
+        <a class="button is-rounded is-link is-light" href="https://doi.org/10.1016/j.actaastro.2026.09.004">
+          <span class="icon"><i class="fas fa-book-open"></i></span>
+          <span>Journal Paper</span>
+        </a>
         <a class="button is-rounded is-link is-light" href="https://arxiv.org/abs/2604.14399">
           <span class="icon"><img src="static/icon/arxiv.svg" alt="arXiv" style="height:1.2em;"></span>
-          <span>Paper</span>
+          <span>Preprint</span>
         </a>
         <a class="button is-rounded is-dark" href="https://github.com/wuaodi/SpaceMind">
           <span class="icon"><i class="fab fa-github"></i></span>
@@ -194,7 +199,7 @@
     <figure>
       <img src="static/images/teaser.png" alt="SpaceMind Overview" style="max-width: 900px; margin: 0 auto; display: block;">
       <figcaption>
-        SpaceMind operates as a VLM-based decision-control hub that perceives through visual sensors, reasons about the current situation, and issues motion and sensor-control commands. It supports three task types across both high-fidelity UE5 simulation (5 satellites, 174 runs) and a physical laboratory (2 satellites, 18 runs).
+        SpaceMind operates as a VLM-based decision-control hub that perceives through visual sensors, reasons about the current situation, and issues motion and sensor-control commands. The journal evaluation spans four task types across a high-fidelity UE5 simulation and a physical laboratory.
       </figcaption>
     </figure>
   </div>
@@ -209,7 +214,7 @@
         Autonomous on-orbit servicing demands embodied agents that perceive through visual sensors, reason about 3D spatial situations, and execute multi-phase tasks over extended horizons. We present <strong>SpaceMind</strong>, a modular and self-evolving vision-language model (VLM) agent framework that decomposes knowledge, tools, and reasoning into three independently extensible dimensions: skill modules with dynamic routing, Model Context Protocol (MCP) tools with configurable profiles, and injectable reasoning-mode skills. An MCP-Redis interface layer enables the same codebase to operate across simulation and physical hardware without modification, and a Skill Self-Evolution mechanism distills operational experience into persistent skill files without model fine-tuning.
       </p>
       <p>
-        We validate SpaceMind through <strong>192 closed-loop runs</strong> across five satellites, three task types, and two environments&mdash;a UE5 simulation and a physical laboratory&mdash;deliberately including degraded conditions to stress-test robustness. Under nominal conditions all modes achieve 90&ndash;100% navigation success; under degradation, the Prospective mode uniquely succeeds in search-and-approach tasks where other modes fail. A self-evolution study shows that the agent recovers from failure in four of six groups from a single failed episode, including complete failure to 100% success and inspection scores improving from 12 to 59 out of 100. Real-world validation confirms zero-code-modification transfer to a physical robot with 100% rendezvous success.
+        The journal study reports <strong>363 closed-loop runs</strong> across five satellites, four task types, and two environments. The 171 stress-test runs cover rotating targets, motion-budget limits, degraded actuation or perception, and a fly-around task. Under nominal conditions all modes achieve 90&ndash;100% navigation success; under degradation, the Prospective mode uniquely succeeds in search-and-approach tasks where other modes fail. A self-evolution study shows that the agent recovers from failure in four of six groups from a single failed episode, including complete failure to 100% success and inspection scores improving from 12 to 59 out of 100. Real-world validation confirms zero-code-modification transfer to a physical robot with 100% rendezvous success.
       </p>
     </div>
   </div>
@@ -221,8 +226,8 @@
     <h2 class="title is-3 has-text-centered">Key Results</h2>
     <div class="highlight-grid">
       <div class="highlight-card">
-        <div class="number">192</div>
-        <div class="desc">Closed-loop runs across 5 satellites, 3 task types, and 2 environments</div>
+        <div class="number">363</div>
+        <div class="desc">Closed-loop runs across 5 satellites, 4 task types, and 2 environments</div>
       </div>
       <div class="highlight-card">
         <div class="number">90–100%</div>
@@ -255,12 +260,14 @@
     <h2 class="title is-3">BibTeX</h2>
     <div class="bibtex-box" id="bibtex">
       <button class="copy-btn" onclick="navigator.clipboard.writeText(document.getElementById('bibtex-text').textContent)">Copy</button>
-<span id="bibtex-text">@article{wu2026spacemind,
-  title={SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing},
+<span id="bibtex-text">@article{wu2027spacemind,
+  title={SpaceMind: A modular and self-evolving embodied vision-language agent framework for autonomous on-orbit servicing},
   author={Wu, Aodi and Han, Haodong and Luo, Xubo and Wang, Ruisuo and He, Shan and Wan, Xue},
   journal={Acta Astronautica},
-  year={2026},
-  note={Under review}
+  year={2027},
+  volume={250},
+  pages={416--431},
+  doi={10.1016/j.actaastro.2026.09.004}
 }</span>
     </div>
   </div>
